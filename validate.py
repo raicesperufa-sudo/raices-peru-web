@@ -34,7 +34,7 @@ for page in pages:
     if parser.h1_count != 1:
         errors.append(f"{page.name}: contiene {parser.h1_count} h1")
     for href in parser.links:
-        local_href = href.split("#", 1)[0]
+        local_href = href.split("#", 1)[0].split("?", 1)[0]
         if not href.startswith(("http:", "https:", "mailto:", "#")) and not (root / local_href).exists():
             errors.append(f"{page.name}: enlace inexistente {href}")
     for src, has_alt in parser.images:

@@ -1,4 +1,4 @@
-const CACHE = 'raices-app-v35';
+const CACHE = 'raices-app-v36';
 const APP_SHELL = [
   './app-raices.html',
   './zona-adulta.html',
@@ -27,6 +27,12 @@ const APP_SHELL = [
   './mindfulness-ninos.html',
   './biblioteca-sonora.html',
   './informe-familiar.html',
+  './blog.html',
+  './tdah-familia-escuela.html',
+  './dua-inclusion-real.html',
+  './cuando-las-notas-pesan.html',
+  './liderar-aula-sin-gritar.html',
+  './desaprobar-no-es-excluir.html',
   './assets/app-raices.css',
   './assets/app-risas.css',
   './assets/app-raices.js',
@@ -104,6 +110,13 @@ const APP_SHELL = [
   './assets/access-dialog.css',
   './assets/informe-familiar.css',
   './assets/informe-familiar.js',
+  './assets/editorial-series.css',
+  './assets/blog-editorial.js',
+  './assets/blog-tdah-puentes-raices.webp',
+  './assets/blog-dua-inclusion-raices.webp',
+  './assets/blog-notas-bienestar-raices.webp',
+  './assets/blog-liderar-aula-raices.webp',
+  './assets/blog-recuperacion-raices.webp',
   './assets/gym-piezas-raices-sprite.png',
   './assets/personaje-quenal-v2.webp',
   './assets/ilustraciones-raices/quenal-mapa-emociones-v1.png',
