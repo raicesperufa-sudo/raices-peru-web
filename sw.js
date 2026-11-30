@@ -1,4 +1,4 @@
-const CACHE = 'raices-app-v34';
+const CACHE = 'raices-app-v35';
 const APP_SHELL = [
   './app-raices.html',
   './zona-adulta.html',

@@ -1,1 +1,6 @@
 [hidden]{display:none!important}
+.activity-pager{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 .25rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.activity-pager button{border:1px solid var(--line);background:#eef5f3;color:var(--ink);border-radius:12px;padding:.7rem 1rem;font:inherit;font-weight:900;cursor:pointer}
+.activity-pager button:disabled{opacity:.42;cursor:default}
+.activity-pager span{font-weight:800;color:#5d737b}
+@media(max-width:780px){.activity-pager{gap:.55rem}.activity-pager span{width:100%;order:-1;text-align:center}}
