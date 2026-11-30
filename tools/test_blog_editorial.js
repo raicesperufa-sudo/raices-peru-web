@@ -27,6 +27,10 @@ async function verifyPage(browser, file, viewport) {
   const response = await page.goto(`${base}/${file}`, { waitUntil: 'domcontentloaded' });
   if (!response || !response.ok()) throw new Error(`${file}: no carga (${response && response.status()})`);
   await page.waitForSelector('[data-article-body] h2');
+  await page.waitForFunction(() => {
+    const image = document.querySelector('[data-article-image]');
+    return image && image.complete && image.naturalWidth > 0;
+  }, null, { timeout: 15000 });
   const title = (await page.locator('h1').textContent()).trim();
   const sourceCount = await page.locator('[data-article-sources] a').count();
   const imageReady = await page.locator('[data-article-image]').evaluate(image => image.complete && image.naturalWidth > 0);
