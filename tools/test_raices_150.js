@@ -1,6 +1,6 @@
 const { chromium } = require('playwright');
 
-const base = 'http://127.0.0.1:8765';
+const base = process.env.RAICES_TEST_BASE || 'http://127.0.0.1:8765';
 
 async function collectTab(page, name) {
   await page.click(`[data-tab="${name}"]`);
