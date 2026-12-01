@@ -59,8 +59,10 @@ async function verifyPage(browser, file, viewport) {
   await page.goto(`${base}/blog.html`, { waitUntil: 'domcontentloaded' });
   const newCards = await page.locator('#nuevos-articulos-titulo + p, [aria-labelledby="nuevos-articulos-titulo"] .blog-card').count();
   const editorialLinks = await page.locator('[aria-labelledby="nuevos-articulos-titulo"] .blog-card a').count();
+  const firstEditorialLink = await page.locator('[aria-labelledby="nuevos-articulos-titulo"] .blog-card a').first().getAttribute('href');
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 2);
   if (newCards < 5 || editorialLinks !== 5) throw new Error('blog.html: no aparecen las cinco publicaciones');
+  if (firstEditorialLink !== 'desaprobar-no-es-excluir.html') throw new Error('blog.html: las publicaciones no están ordenadas de la más reciente a la más antigua');
   if (overflow) throw new Error('blog.html: desborde horizontal en celular');
   await context.close();
   await browser.close();
