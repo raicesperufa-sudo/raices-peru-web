@@ -34,10 +34,14 @@ async function verifyPage(browser, file, viewport) {
   const title = (await page.locator('h1').textContent()).trim();
   const sourceCount = await page.locator('[data-article-sources] a').count();
   const imageReady = await page.locator('[data-article-image]').evaluate(image => image.complete && image.naturalWidth > 0);
+  const conceptMaps = await page.locator('.concept-map').count();
+  const recommendations = await page.locator('.editorial-recommendation').count();
+  const philosophyClouds = await page.locator('.raices-cloud').count();
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 2);
   if (!title) throw new Error(`${file}: título vacío`);
   if (sourceCount < 2) throw new Error(`${file}: faltan fuentes`);
   if (!imageReady) throw new Error(`${file}: portada no cargó`);
+  if (conceptMaps !== 1 || recommendations !== 1 || philosophyClouds !== 1) throw new Error(`${file}: falta mapa, recomendación o nube RAÍCES`);
   if (overflow) throw new Error(`${file}: desborde horizontal en ${viewport.width}px`);
   if (errors.length) throw new Error(`${file}: ${errors.join(' | ')}`);
   await context.close();

@@ -73,6 +73,7 @@ if (nav) {
     'foco-movimiento-raices.html': 'Hola, soy Queñal. Vamos a mirar, encontrar y coordinar a nuestro ritmo. Puedes repetir, cambiar el movimiento o hacer una pausa.',
     'matematicas-raices.html': 'Hola, soy Queñal. En matemáticas primero miramos, después representamos y al final usamos números.',
     'centro-tablas-raices.html': 'Hola, soy Queñal. Vamos a comprender las tablas con grupos, relaciones y estrategias. El mapa orienta el siguiente paso sin poner notas.',
+    'decisiones-raices.html': 'Hola, soy Queñal. Vamos a escuchar diferentes necesidades, imaginar posibilidades y explicar una decisión. Puedes pedir una pista o tomarte más tiempo.',
     'pintar-mandalas.html': 'Hola, soy Queñal. Elige un color y toca una zona para rellenarla. También puedes usar el pincel.'
   };
   let voices = [];

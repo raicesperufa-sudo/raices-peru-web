@@ -9,7 +9,7 @@
       image: 'assets/blog-tdah-puentes-raices.webp',
       alt: 'Familia, docente, estudiante y Queñal conversan alrededor de apoyos visuales en una escuela urbana',
       date: '31 de octubre de 2026',
-      time: '12 min',
+      time: '14 min',
       body: `
         <p class="article-lead">Muchas familias empiezan reconociendo señales en sus hijos, pero después no saben cómo conseguir una evaluación, cómo conversar con el colegio o qué apoyos pueden solicitar. RAÍCES quiere ofrecer una ruta comprensible: observar, preguntar, registrar y construir acuerdos.</p>
         <h2>Señales para observar, no para diagnosticar</h2>
@@ -50,7 +50,7 @@
       image: 'assets/blog-dua-inclusion-raices.webp',
       alt: 'Docente y estudiantes, junto a Queñal, participan mediante imágenes, bloques, conversación y escritura',
       date: '14 de noviembre de 2026',
-      time: '8 min',
+      time: '10 min',
       body: `
         <p class="article-lead">La inclusión no se demuestra en una declaración institucional. Se hace visible en cómo se explica una consigna, cómo se acompaña un error, cómo se interviene ante una burla y cómo se permite demostrar lo aprendido.</p>
         <h2>El DUA no es una palabra decorativa</h2>
@@ -77,10 +77,10 @@
       kicker: 'Segunda quincena de noviembre · Serie: La escuela también debe aprender',
       title: 'Cuando las notas pesan más que los niños',
       deck: 'El cierre escolar no debería convertirse en una carrera donde el bienestar y la dignidad queden atrás.',
-      image: 'assets/blog-notas-bienestar-raices.webp',
+      image: 'assets/blog-notas-bienestar-raices-v2.webp',
       alt: 'Queñal y una adulta organizan una tarea en pasos breves con espacio para agua, descanso y conversación',
       date: '28 de noviembre de 2026',
-      time: '8 min',
+      time: '10 min',
       body: `
         <p class="article-lead">Al final del año se acumulan evaluaciones, proyectos y tareas. Motivar a un estudiante no es lo mismo que asustarlo. Cuando toda la atención se concentra en una nota, algunos niños comienzan a creer que una dificultad describe quiénes son.</p>
         <h2>El cuerpo también habla</h2>
@@ -106,7 +106,7 @@
       image: 'assets/blog-liderar-aula-raices.webp',
       alt: 'Docente guía una clase activa mientras Queñal y sus compañeros realizan una pausa breve de movimiento',
       date: '2 de diciembre de 2026',
-      time: '9 min',
+      time: '11 min',
       body: `
         <p class="article-lead">Que un estudiante esté sentado y en silencio no significa necesariamente que esté aprendiendo. La atención, la comprensión y el aprendizaje no pueden medirse únicamente por la quietud del cuerpo.</p>
         <h2>La autoridad no necesita humillar</h2>
@@ -135,7 +135,7 @@
       image: 'assets/blog-recuperacion-raices.webp',
       alt: 'Familia, docente y Queñal organizan una ruta breve de recuperación con aprendizaje, apoyo y una meta',
       date: '11 de diciembre de 2026',
-      time: '10 min',
+      time: '12 min',
       body: `
         <p class="article-lead">Desaprobar una competencia o necesitar recuperación pedagógica no define la inteligencia, el valor ni el futuro de un estudiante. Sí indica que existen aprendizajes pendientes y que conviene revisar cómo se enseñaron, practicaron y evaluaron.</p>
         <h2>¿Las clases particulares son siempre la respuesta?</h2>
@@ -161,6 +161,77 @@
     }
   };
 
+  const extensions = {
+    'tdah-puentes': {
+      heading: 'Del diagnóstico al puente: una ruta que sí se puede revisar',
+      intro: 'Un apoyo útil no empieza con una etiqueta ni termina al entregar un informe. Empieza al describir una situación concreta y continúa cuando familia, escuela y estudiante revisan juntos si la ayuda realmente facilita participar, organizarse o aprender.',
+      mapTitle: 'Mapa de acuerdos entre familia y escuela',
+      nodes: [
+        ['1 · Observar', 'Describir qué sucede, en qué momento y qué ya ayuda.'],
+        ['2 · Preguntar', 'Escuchar al estudiante y distinguir necesidad, barrera y contexto.'],
+        ['3 · Acordar', 'Elegir uno o dos apoyos claros, responsables y una fecha de revisión.'],
+        ['4 · Revisar', 'Conservar lo útil, ajustar lo insuficiente y registrar cambios concretos.']
+      ],
+      recommendation: '<strong>Recomendación práctica:</strong> llevar a la reunión una hoja breve con tres columnas: situación observada, apoyo que ya funciona y acuerdo que se probará durante una o dos semanas. Evita reunir solo errores y permite evaluar algo específico.',
+      cloud: 'La persona es más amplia que cualquier diagnóstico. Miramos necesidades, fortalezas, vínculos y contextos antes de decidir un apoyo.'
+    },
+    dua: {
+      heading: 'Cómo se reconoce una inclusión que ocurre de verdad',
+      intro: 'El DUA se vuelve concreto cuando cambia las decisiones de planificación. No basta con entregar una ficha distinta al final: conviene anticipar dónde puede aparecer una barrera y ofrecer formas comprensibles de acceder, participar y mostrar lo aprendido.',
+      mapTitle: 'Cuadro sinóptico de una clase accesible',
+      nodes: [
+        ['Propósito común', 'Definir qué aprendizaje es esencial y qué elementos pueden variar.'],
+        ['Acceso', 'Combinar explicación oral, texto claro, ejemplos, objetos o apoyos visuales.'],
+        ['Participación', 'Ofrecer maneras seguras de preguntar, colaborar, moverse o hacer una pausa.'],
+        ['Expresión', 'Permitir demostrar comprensión con una respuesta oral, escrita, visual o práctica cuando corresponda.']
+      ],
+      recommendation: '<strong>Recomendación práctica:</strong> escoger una sola clase y revisar tres preguntas: ¿quién podría quedar fuera?, ¿qué apoyo beneficiaría a más personas? y ¿cómo sabremos si aumentó la participación sin reducir el propósito?',
+      cloud: 'Apoyar no es hacer todo más fácil. Es retirar barreras innecesarias para que el esfuerzo se concentre en aprender.'
+    },
+    notas: {
+      heading: 'Del apuro a un plan posible',
+      intro: 'Cuando el calendario aprieta, acumular tareas puede producir más actividad sin producir más comprensión. Un plan razonable diferencia lo urgente de lo importante, protege el descanso y define cuándo corresponde pedir apoyo adicional.',
+      mapTitle: 'Mapa para acompañar el cierre escolar',
+      nodes: [
+        ['Escuchar', 'Identificar qué preocupa, qué duele y en qué parte exacta aparece la dificultad.'],
+        ['Priorizar', 'Elegir el aprendizaje central antes de añadir nuevas tareas.'],
+        ['Dosificar', 'Alternar trabajo breve, agua, movimiento o descanso según la necesidad.'],
+        ['Coordinar', 'Compartir con la escuela avances, barreras y ajustes que necesitan revisión.'],
+        ['Cuidar', 'Consultar si los síntomas físicos o emocionales son intensos, persistentes o preocupantes.']
+      ],
+      recommendation: '<strong>Recomendación práctica:</strong> preparar un bloque visible de 20 a 30 minutos con una meta concreta, una pausa acordada y un cierre breve: «qué comprendí, qué falta y qué ayuda necesito». El tiempo puede reducirse según la persona.',
+      cloud: 'La responsabilidad puede crecer sin amenazas. El afecto, la dignidad y el derecho al descanso no dependen de una nota.'
+    },
+    liderar: {
+      heading: 'Una secuencia para sostener la clase sin escalar el conflicto',
+      intro: 'La autoridad respetuosa no es pasividad. Organiza, anticipa, interviene y repara. La diferencia está en que corrige la situación sin convertir una conducta o un momento difícil en la identidad del estudiante.',
+      mapTitle: 'Mapa de liderazgo pedagógico',
+      nodes: [
+        ['Regularse', 'Bajar el volumen propio, observar y elegir una intervención proporcional.'],
+        ['Orientar', 'Dar una instrucción breve, visible y comprobable.'],
+        ['Activar', 'Modelar, practicar con apoyo y permitir participación real.'],
+        ['Pausar', 'Ofrecer movimiento o descanso sensorial sin imponer una única opción.'],
+        ['Retroalimentar', 'Describir el avance y el siguiente paso sin humillar ni comparar.']
+      ],
+      recommendation: '<strong>Recomendación práctica:</strong> durante una semana, probar una sola rutina de apertura y una sola pausa voluntaria. Registrar qué cambió en el inicio, la participación y el cierre antes de añadir nuevas estrategias.',
+      cloud: 'La calma no elimina los límites. Permite sostenerlos con claridad, proporcionalidad y respeto por la persona.'
+    },
+    recuperacion: {
+      heading: 'Recuperar significa volver a enseñar, no repetir el castigo',
+      intro: 'Un plan de recuperación debe señalar la habilidad pendiente, la forma de apoyo y la evidencia que permitirá revisar el avance. Si solo aumenta la cantidad de tareas, puede ocultar la dificultad en lugar de resolverla.',
+      mapTitle: 'Cuadro sinóptico de una recuperación con propósito',
+      nodes: [
+        ['Precisar', 'Nombrar el aprendizaje pendiente con palabras comprensibles.'],
+        ['Enseñar', 'Elegir una explicación, representación o ejemplo diferente.'],
+        ['Practicar', 'Proponer pocas actividades graduadas con retroalimentación cercana.'],
+        ['Comprobar', 'Recoger una evidencia pertinente, no solamente horas de trabajo.'],
+        ['Ajustar', 'Revisar el plan y mantener descanso, juego, vínculos y necesidades básicas.']
+      ],
+      recommendation: '<strong>Recomendación práctica:</strong> solicitar un plan escrito de una página: competencia o habilidad pendiente, dos acciones de apoyo, responsable, plazo razonable y criterio de revisión. Así la recuperación deja de ser una amenaza indefinida.',
+      cloud: 'Una dificultad académica pide una nueva oportunidad de aprender. Nunca autoriza a retirar dignidad, necesidades básicas o pertenencia.'
+    }
+  };
+
   const root = document.querySelector('[data-editorial-article]');
   if (!root) return;
   const article = articles[root.dataset.editorialArticle];
@@ -174,7 +245,23 @@
   const hero = document.querySelector('[data-article-image]');
   hero.src = article.image;
   hero.alt = article.alt;
-  document.querySelector('[data-article-body]').innerHTML = article.body;
+  const articleBody = document.querySelector('[data-article-body]');
+  const extension = extensions[root.dataset.editorialArticle];
+  articleBody.innerHTML = article.body;
+  if (extension) {
+    const section = document.createElement('section');
+    section.className = 'article-extension';
+    section.innerHTML = `
+      <h2>${extension.heading}</h2>
+      <p>${extension.intro}</p>
+      <figure class="concept-map">
+        <figcaption>${extension.mapTitle}</figcaption>
+        <div>${extension.nodes.map(([title, text], index) => `<article><span>${index + 1}</span><h3>${title}</h3><p>${text}</p></article>`).join('')}</div>
+      </figure>
+      <aside class="editorial-recommendation"><span aria-hidden="true">✦</span><p>${extension.recommendation}</p></aside>
+      <aside class="raices-cloud"><img src="assets/isotipo-raices.webp" alt=""><div><strong>Nube RAÍCES</strong><p>${extension.cloud}</p><small>La persona antes que el diagnóstico · apoyos proporcionales · autonomía contextual</small></div></aside>`;
+    articleBody.append(section);
+  }
   document.querySelector('[data-article-sources]').innerHTML = `<h2>Fuentes y alcance</h2><p>Contenido educativo e informativo. No sustituye evaluación clínica, asesoría legal ni la revisión individual de cada situación.</p><ul>${article.sources.map(([label, url]) => `<li><a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a></li>`).join('')}</ul>`;
   const next = document.querySelector('[data-article-next]');
   next.href = article.next[1];

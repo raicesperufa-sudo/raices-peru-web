@@ -1,4 +1,4 @@
-const CACHE = 'raices-app-v37';
+const CACHE = 'raices-app-v39';
 const APP_SHELL = [
   './app-raices.html',
   './zona-adulta.html',
@@ -19,6 +19,7 @@ const APP_SHELL = [
   './laboratorio-operaciones.html',
   './mapa-emociones.html',
   './aventuras-quenal.html',
+  './decisiones-raices.html',
   './mapas-quenal.html',
   './diversion-quenal.html',
   './ondas-raices.html',
@@ -89,6 +90,10 @@ const APP_SHELL = [
   './assets/aventuras-biblioteca-temas.js',
   './assets/aventuras-quenal-adaptativo.js',
   './assets/aventuras-adaptativo.css',
+  './assets/decisiones-promo.css',
+  './assets/decisiones-raices.css',
+  './assets/decisiones-raices-data.js',
+  './assets/decisiones-raices.js',
   './assets/mapas-quenal.css',
   './assets/mapas-quenal.js',
   './assets/modulos-quenal.css',
@@ -114,7 +119,7 @@ const APP_SHELL = [
   './assets/blog-editorial.js',
   './assets/blog-tdah-puentes-raices.webp',
   './assets/blog-dua-inclusion-raices.webp',
-  './assets/blog-notas-bienestar-raices.webp',
+  './assets/blog-notas-bienestar-raices-v2.webp',
   './assets/blog-liderar-aula-raices.webp',
   './assets/blog-recuperacion-raices.webp',
   './assets/gym-piezas-raices-sprite.png',

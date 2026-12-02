@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#075c70">
+  <meta name="description" content="Pequeñas decisiones, grandes caminos: dilemas y proyectos acompañados por Queñal dentro de App RAÍCES.">
+  <title>Pequeñas decisiones, grandes caminos · RAÍCES Perú</title>
+  <link rel="stylesheet" href="assets/access-dialog.css?v=20261201-1">
+  <link rel="stylesheet" href="assets/decisiones-raices.css?v=20261201-1">
+  <script defer src="assets/site.js?v=20261201-1"></script>
+  <script defer src="assets/pedagogia-raices.js?v=20261201-1"></script>
+  <script defer src="assets/decisiones-raices-data.js?v=20261201-1"></script>
+  <script defer src="assets/decisiones-raices.js?v=20261201-1"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar a la aventura</a>
+  <header class="topbar">
+    <a class="brand" href="app-raices.html"><img src="assets/isotipo-raices.webp" alt=""><span><b>RAÍCES</b><small>Aventuras con Queñal</small></span></a>
+    <a class="back" href="aventuras-quenal.html">← Volver a Aprendiendo con Queñal</a>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">Programa permanente · decisiones abiertas</p><h1>Pequeñas decisiones,<br>grandes caminos</h1><p>Observa una situación, escucha distintas necesidades y construye una posibilidad. Aquí no buscamos una única respuesta: aprendemos a explicar, combinar y volver a pensar.</p><button type="button" class="primary" data-start>Comenzar con Queñal</button></div>
+      <img src="assets/personaje-quenal-v2.webp" alt="Queñal acompaña una conversación con respeto">
+    </section>
+
+    <section class="principle" aria-label="Filosofía RAÍCES"><img src="assets/isotipo-raices.webp" alt=""><div><p class="eyebrow">Filosofía RAÍCES</p><h2>La persona antes que el reto</h2><p>Puedes escuchar otra vez, pedir una pista, combinar ideas, tomarte más tiempo o continuar después.</p></div></section>
+
+    <section class="catalog" id="catalogo" aria-labelledby="catalog-title">
+      <div><p class="eyebrow">Primera aventura funcional</p><h2 id="catalog-title">Elige un camino</h2><p>Las siguientes historias se incorporarán cuando estén completas y verificadas. No mostramos borradores como si fueran actividades terminadas.</p></div>
+      <article class="adventure-card">
+        <div class="card-scene" aria-hidden="true"><span>⚽</span><span>💬</span><span>🌿</span></div>
+        <div><p class="eyebrow">RA-AV-001 · Libre</p><h3>Un recreo para todos</h3><p>Inclusión, convivencia y decisiones que consideran diferentes necesidades.</p><button type="button" class="primary" data-start>Abrir aventura</button></div>
+      </article>
+    </section>
+
+    <section class="experience" id="aventura" hidden aria-labelledby="activity-title">
+      <div class="progress-head"><span id="step-label">Paso 1 de 6</span><span id="activity-state">Listos para reconocer</span></div>
+      <div class="progress-track" aria-hidden="true"><i id="progress-bar"></i></div>
+      <ol class="method" aria-label="Método RAÍCES" id="method-list"></ol>
+
+      <article class="step-panel" data-step="0">
+        <div class="story-visual"><span>⚽</span><span>💬</span><span>🌳</span><span>🤫</span></div>
+        <div><p class="eyebrow">R · Reconocer</p><h2 id="activity-title">Un recreo para todos</h2><p class="story" id="situation"></p><div class="voice-controls"><button type="button" data-listen>🔊 Escuchar</button><button type="button" data-stop>■ Detener</button><label>Ritmo <select data-rate><option value="0.68">Lento</option><option value="0.76" selected>Suave</option><option value="0.88">Normal</option></select></label></div><button type="button" class="primary" data-next>Reconocí la situación →</button></div>
+      </article>
+
+      <article class="step-panel" data-step="1" hidden>
+        <p class="eyebrow">A · Analizar</p><h2>¿Qué podría necesitar cada persona?</h2>
+        <div class="needs-grid"><button type="button" data-need="juego"><b>⚽ Quienes quieren jugar</b><span>Movimiento, reglas y espacio.</span></button><button type="button" data-need="conversar"><b>💬 Quienes quieren conversar</b><span>Un lugar donde puedan escucharse.</span></button><button type="button" data-need="calma"><b>🌿 Quien necesita tranquilidad</b><span>Menos ruido y una opción de descanso.</span></button></div>
+        <p class="support-note" id="need-note">Puedes mirar las tres perspectivas. Ninguna necesidad hace a una persona mejor o peor.</p>
+        <div class="actions"><button type="button" data-back>← Volver</button><button type="button" class="primary" data-next>Analizar posibilidades →</button></div>
+      </article>
+
+      <article class="step-panel" data-step="2" hidden>
+        <p class="eyebrow">Í · Imaginar</p><h2 id="decision-question"></h2><p>Elige una o varias posibilidades. También puedes proponer otra.</p>
+        <div class="alternatives" id="alternatives"></div>
+        <button type="button" class="other-toggle" data-other-toggle>＋ Tengo otra idea</button>
+        <div class="other-idea" data-other-box hidden><label for="other-text">Mi posibilidad</label><textarea id="other-text" maxlength="180" placeholder="Cuéntala sin escribir nombres, colegio ni datos personales."></textarea></div>
+        <div class="support-actions"><button type="button" data-hint>💡 Necesito una pista</button><button type="button" data-time>⏳ Necesito más tiempo</button><button type="button" data-replay>🔊 Escuchar de nuevo</button></div>
+        <p class="feedback" id="support-feedback" aria-live="polite"></p>
+        <div class="actions"><button type="button" data-back>← Volver</button><button type="button" class="primary" data-next>Considerar mi idea →</button></div>
+      </article>
+
+      <article class="step-panel" data-step="3" hidden>
+        <p class="eyebrow">C · Considerar</p><h2>Antes de elegir, mira lo que podría pasar</h2><div class="reflection-grid" id="reflection-grid"></div>
+        <label class="reflection-text" for="reflection-text">Lo que estoy pensando <span>(opcional)</span></label><textarea id="reflection-text" maxlength="220" placeholder="Puedes escribir, contarlo en voz alta o continuar sin responder."></textarea>
+        <div class="actions"><button type="button" data-back>← Volver</button><button type="button" class="primary" data-next>Expresar mi decisión →</button></div>
+      </article>
+
+      <article class="step-panel" data-step="4" hidden>
+        <p class="eyebrow">E · Elegir y expresar</p><h2>Esta es la posibilidad que construiste</h2><div class="choice-summary" id="choice-summary"></div><p class="feedback" id="activity-feedback"></p>
+        <label class="explain" for="explain-text">¿Qué te hizo pensar en esta posibilidad? <span>(opcional)</span></label><textarea id="explain-text" maxlength="220" placeholder="Puedes explicarlo con palabras, un dibujo o una conversación."></textarea>
+        <div class="actions"><button type="button" data-back>← Volver</button><button type="button" class="primary" data-next>Seguir aprendiendo →</button></div>
+      </article>
+
+      <article class="step-panel" data-step="5" hidden>
+        <p class="eyebrow">S · Seguir aprendiendo</p><h2>Convierte la idea en algo que puedas crear</h2>
+        <div class="transfer-grid"><section><span>🎨</span><h3>Diseña un patio inclusivo</h3><p id="creative-task"></p></section><section><span>🏠</span><h3>Conversación en familia</h3><p id="family-task"></p></section></div>
+        <div class="journal"><div><p class="eyebrow">Bitácora voluntaria</p><h3>Guarda solo si tú quieres</h3><p>Se queda en este dispositivo. Puedes borrarla ahora o después.</p></div><label for="journal-prompt">Quiero registrar</label><select id="journal-prompt"></select><textarea id="journal-text" maxlength="240" placeholder="No escribas nombres ni datos personales."></textarea><div class="journal-actions"><button type="button" data-save-journal>Guardar en este dispositivo</button><button type="button" data-clear-journal>Borrar mi bitácora</button></div><p id="journal-status" aria-live="polite"></p><ul id="journal-list"></ul></div>
+        <div class="finish-actions"><button type="button" data-later>Continuar después</button><button type="button" class="primary" data-finish>Terminar por hoy</button></div>
+      </article>
+
+      <section class="completion" id="completion" hidden><p class="eyebrow">Cierre natural</p><h2>Tu idea puede seguir creciendo</h2><p>No recibiste una nota porque este reto no tiene una única respuesta. Observaste necesidades, combinaste posibilidades y explicaste una decisión.</p><div><a class="primary" href="informe-familiar.html">Ver informe familiar</a><button type="button" data-restart>Explorar otra vez</button></div></section>
+    </section>
+  </main>
+  <nav class="bottom-nav" aria-label="Navegación"><a href="app-raices.html"><span>⌂</span>Inicio</a><a href="app-raices.html#jugar"><span>◇</span>Jugar</a><a href="app-raices.html#calma"><span>◌</span>Calma</a><a href="informe-familiar.html"><span>♙</span>Adultos</a></nav>
+</body>
+</html>
