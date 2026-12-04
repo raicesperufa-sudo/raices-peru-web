@@ -1,0 +1,21 @@
+/* Lector acompañado: audio opcional y seguimiento visual sincronizado. */
+.reader-console { margin-top: 20px; padding: 20px; border: 1px solid #ffffff45; border-radius: 22px; background: #fff; color: #173c49; }
+.reader-mode { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.reader-mode > div, .reader-controls { display: flex; gap: 9px; flex-wrap: wrap; }
+.reader-mode button, .reader-controls button { border: 1px solid #c8d7d5; border-radius: 999px; background: #fff; color: #173c49; padding: 10px 14px; font-weight: 800; cursor: pointer; }
+.reader-mode button.active, .reader-mode button[aria-pressed="true"], .reader-controls #reader-play { background: #e9ae4b; border-color: #e9ae4b; }
+.reader-controls button:disabled { cursor: not-allowed; opacity: .48; }
+.reader-preview { margin: 14px 0 10px; padding: 12px 14px; border-radius: 14px; background: #eef7f5; font-weight: 800; }
+#reader-status { min-height: 1.6em; margin: 12px 0 0; color: #49656c; }
+.instruction-live { margin: 10px 0 0; padding: 12px; border-left: 4px solid #e9ae4b; border-radius: 10px; background: #fff8e6; }
+.read-unit { display: inline-block; margin: .05em .02em; padding: .03em .09em; border-radius: .28em; transition: background .18s, color .18s, box-shadow .18s, transform .18s; }
+.read-unit.was-read { background: #dff0df; color: #24563c; }
+.read-unit.is-reading { position: relative; z-index: 1; background: #ffd665; color: #153b47; box-shadow: 0 0 0 4px #ffd66555, 0 0 23px #ffd665; transform: scale(1.09); font-weight: 900; }
+.read-letter { min-width: 1em; text-align: center; }
+.read-syllable { padding: .25em .4em; }
+.model-syllables, .color-words { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 14px 0; font-size: 1.45em; font-weight: 900; }
+.model-syllables i { font-style: normal; background: #edf7f6; }
+.story-text { line-height: 2; }
+.tracked-line { line-height: 1.9; }
+@media (max-width: 620px) { .reader-mode { align-items: stretch; } .reader-mode > div, .reader-controls { display: grid; grid-template-columns: 1fr 1fr; } .reader-controls button { padding: 11px 8px; } }
+@media (prefers-reduced-motion: reduce) { .read-unit { transition: none; } }

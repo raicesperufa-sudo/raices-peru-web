@@ -1,10 +1,14 @@
-const CACHE = 'raices-app-v41';
+const CACHE = 'raices-app-v43';
 const APP_SHELL = [
   './app-raices.html',
   './leer-con-alegria.html',
   './leer-con-alegria/index.html',
   './leer-con-alegria/styles.css',
+  './leer-con-alegria/reader.css',
+  './leer-con-alegria/activities.css',
   './leer-con-alegria/app.js',
+  './leer-con-alegria/reader.js',
+  './leer-con-alegria/activities.js',
   './leer-con-alegria/manifest.webmanifest',
   './leer-con-alegria/service-worker.js',
   './zona-adulta.html',
