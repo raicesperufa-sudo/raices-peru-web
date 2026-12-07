@@ -3,6 +3,12 @@
 .expanded-visual { min-width: 110px; text-align: center; font-size: clamp(2.4rem, 8vw, 5rem); }
 .expanded-text { margin: 0; text-align: center; font-family: Georgia, serif; font-size: clamp(1.7rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.8; }
 .expanded-question { padding: 14px 16px; border-left: 5px solid #e9ae4b; border-radius: 12px; background: #fff8e5; font-weight: 800; }
+.reading-pyramid { display: grid; gap: 8px; width: 100%; }
+.pyramid-line { margin: 0 auto; padding: 8px 18px; border-radius: 12px; background: #fff; text-align: center; font-family: Georgia, serif; font-size: clamp(1.2rem, 3vw, 2rem); font-weight: 800; }
+.pyramid-level-1 { width: 28%; min-width: 100px; }
+.pyramid-level-2 { width: 42%; min-width: 140px; }
+.pyramid-level-3 { width: 66%; min-width: 200px; }
+.pyramid-level-4 { width: 92%; }
 .built-label { text-align: center; font-size: 1.25em; }
 .expanded-parts { margin: 16px 0; }
 @media (max-width: 650px) { .expanded-reading { grid-template-columns: 1fr; } .expanded-visual { min-width: 0; } }
